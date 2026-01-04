@@ -1,0 +1,15 @@
+[project]
+name = "sql-alchemy-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.17.2",
+    "asyncmy>=0.2.10",
+    "asyncpg>=0.31.0",
+    "psycopg[binary]>=3.3.2",
+    "pymysql>=1.1.2",
+    "sqlalchemy>=2.0.45",
+]
